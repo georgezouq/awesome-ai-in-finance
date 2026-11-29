@@ -209,6 +209,7 @@ Price and Volume process with Technology Analysis Indices
 - [ml-quant-trading](https://github.com/initial-d/ml-quant-trading) - PyTorch research stack for mask-aware multi-factor modeling, ML baselines, portfolio optimization, and vectorized backtesting.
 - [skfolio](https://github.com/skfolio/skfolio) - Python library for portfolio optimization built on top of scikit-learn.
 - [CAST](https://github.com/FanBroWell/CAST) - Cross-asset Kalman filtering with model predictive control for limiting portfolio drawdown (ICDM 2026).
+- [Destiny Quant Risk Sandbox](https://nandai.org/tools/quant-risk-sandbox) - Client-side portfolio risk calculator computing CAGR, Sharpe/Sortino, Calmar, Max Drawdown, Ulcer Index, 95% VaR/CVaR, and Mulberry32 Monte Carlo sweeps in browser RAM. Informational only; not investment advice.
 
 
 ### High Frequency Trading
