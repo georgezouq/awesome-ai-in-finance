@@ -99,6 +99,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 
 ### Market Data
 
+- [assetfeed/assetfeed-mcp](https://github.com/assetfeed/assetfeed-mcp) - **Official** AssetFeed hosted MCP server: read-only mention counts, recaps and market data for crypto, stocks, ETFs, forex and commodities. Remote server, closed source; sign in with OAuth or use an API key; tool calls use credits.
 - [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server with 39 tools for screeners, multi-timeframe technical analysis, walk-forward backtests, news and sentiment across stocks, crypto, forex, and futures.
 - [dgunning/edgartools](https://github.com/dgunning/edgartools) - 11 MCP tools for SEC EDGAR — every filing type (10-K, 10-Q, 8-K, S-1), no API key required; 1,800+ Smithery installs.
 - [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) - Structured access to income statements, balance sheets, cash flows, stock prices, and market news via the Financial Datasets API.
@@ -113,7 +114,6 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - Federal Reserve Economic Data (FRED) MCP server: access 800,000+ macroeconomic time series.
 - [livetennisapi/livetennisapi-mcp](https://github.com/livetennisapi/livetennisapi-mcp) - Open-source MCP server for tennis scores, fixtures, rankings, and win probabilities for prediction-market research. API plan limits apply.
 - [itulo/eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - Open-source MCP server for official EU open data: ECB FX rates, policy rates and HICP inflation, EU consolidated sanctions screening, VIES VAT validation, and GLEIF LEI ownership chains. No API key for these tools; same tools also available as pay-per-use Apify actors.
-- [assetfeed/assetfeed-mcp](https://github.com/assetfeed/assetfeed-mcp) - **Official** AssetFeed hosted MCP server: read-only mention counts, recaps and market data for crypto, stocks, ETFs, forex and commodities. Remote server, closed source; sign in with OAuth or use an API key; tool calls use credits.
 
 ### Trading Execution
 
@@ -326,6 +326,7 @@ Price and Volume process with Technology Analysis Indices
 
 ## Research Tools
 
+- [AssetFeed Classifier API](https://assetfeed.com/models/classifier) - API that labels finance posts and screenshots: content type, promo type, asset classes, event type, direction and entities, plus OCR text of images. Needs an API key; 20 requests per minute.
 - [DDScore](https://www.ddscore.ai/for-investor/) - AI-assisted first-pass due diligence for private-company materials, producing a structured 0–100 score and written report across 12 dimensions while checking relevant claims against current public sources. Supports analyst judgement; not investment advice or a replacement for full due diligence.
 - [Synthical](https://synthical.com) - AI-powered collaborative environment for Research.
 - 🌟🌟 [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Trade efficiently with reinforcement learning.
@@ -349,7 +350,6 @@ Price and Volume process with Technology Analysis Indices
 - [StockTipsArena](https://stocktipsarena.com) - AI-extracted Indian equity (NSE) analyst recommendation tracker, SEBI registry directory, and stock screener auditing 27,000+ public calls against exchange OHLCV candles, with an open CC BY 4.0 benchmark dataset ([GitHub](https://github.com/StockTipsArena/india-analyst-accuracy-benchmark)) and MCP server ([GitHub](https://github.com/StockTipsArena/stocktipsarena-mcp)). Free tier available.
 - [FinTwin](https://github.com/SpiliosDimakopoulos/fintwin) - Open source digital twin of 390+ public companies' finances built from SEC XBRL filings, with Monte Carlo stress tests, conformal forecast intervals and an out-of-sample backtest on 5,000+ SEC filers. Live dashboard and paper included.
 - [wallstreetype-research](https://github.com/lss680455-create/wallstreetype-research) - Agent-agnostic equity-research pipeline that turns sell-side report methodology into runnable code: a dual-market data layer (US / A-share), institutional chart families, six layout templates, and Markdown-to-Word/PDF report production.
-- [AssetFeed Classifier API](https://assetfeed.com/models/classifier) - API that labels finance posts and screenshots: content type, promo type, asset classes, event type, direction and entities, plus OCR text of images. Needs an API key; 20 requests per minute.
 
 ## Trading System
 
