@@ -288,6 +288,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [SplitScanner](https://splitscanner.com) - Reverse stock split calendar and history for US stocks: ratio, effective date and stage, each linked to the SEC filing or exchange notice behind it. Ratios, dates and history are free; a hosted MCP server and full detail need the $9.99/month plan.
 
 #### Crypto Currencies
 
