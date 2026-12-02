@@ -92,6 +92,9 @@ With the power of the latest artificial intelligence research, people analyze & 
 - [financeskills](https://github.com/GAJETOso/financeskills) - Agent skills for financial reporting, audit, reconciliation, journal entries, and accounting workflows referencing IFRS and GAAP.
 - [Krexa](https://github.com/Krexa-xyz/skills) - Agent skill and remote MCP server for turning a trading idea, post or video into fixed rules, backtesting and paper-trading them free, and requesting a user-approved live trading agent on Binance, Coinbase, Kraken, OKX, Bybit, MEXC, Hyperliquid, Polymarket and Solana DEXs.
 - [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - Read-only trading journal and review harness for agents: freezes point-in-time evidence packs, replays them deterministically, and grades rule candidates on a frozen 240-case finance benchmark. MIT.
+- [AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping) - Auditable deep-tech lineage and commercialization mapping skill verified via OpenAlex + Wikidata P184, rendering Graphviz research atlases and 16:9 executive slide swimlanes from a single canonical JSON. MIT.
+- [investment-ai-lab](https://github.com/AlphaMao1/investment-ai-lab) - Fundamental investment research and deterministic financial modeling skill suite: zero-dependency Python Expectations Investing reverse DCF solver, formula-first Excel market sizing with QA gates, position thesis monitoring, and evidence-anchored research reports. MIT.
+- [progressive-investment-research](https://github.com/AlphaMao1/progressive-investment-research) - Cumulative, human-recoverable investment research dossier skill maintaining Current Model, single-source P0/P1 signal registry, falsifiers, and structural validation across research rounds. MIT.
 
 ## MCP Servers
 
