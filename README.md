@@ -306,6 +306,7 @@ Price and Volume process with Technology Analysis Indices
 - [0xArchive](https://0xarchive.io/) - Real-time and historical Hyperliquid and Lighter market data via REST and WebSocket APIs.
 - [AgentServices](https://agentservices.to) - Crypto market data, on-chain analytics, and FX data via REST and MCP, with free endpoints and metered paid access.
 - [TokenSonar](https://tokensonar.com/data/) - Institutional adoption scores (0-100) for cryptocurrencies built from spot-ETF assets, institutional partners, news and on-chain real-world-asset value; free JSON download with published methodology, updated twice daily.
+- [Crypto Exchange API Latency by City](https://github.com/DanielChernov7/exchange-latency) - Round-trip latency from cloud servers in 21 cities to the public APIs of Binance, Bybit, OKX, Coinbase, Kraken and Hyperliquid, for choosing where to host a trading bot. Free CSV (CC BY 4.0) with the measurement script; live table at [nocthost.com](https://nocthost.com/exchange-latency).
 
 #### News Data
 
