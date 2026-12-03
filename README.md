@@ -322,6 +322,7 @@ Price and Volume process with Technology Analysis Indices
 - [PolyMind](https://polyminds.netlify.app/) - Real-time Polymarket trading alerts with multi-AI analysis (Groq, Claude, Gemini). Track whale bets, volume spikes, coordinated wallets, and 12 signal types. Free tier available.
 - [Live Tennis API](https://docs.livetennisapi.com) - Tennis scores, win probabilities, and historical match results for prediction-market research via REST and WebSocket. History and advanced features require paid plans.
 - [Resolved Markets](https://resolvedmarkets.com) - Historical Polymarket order book snapshots, trades and resolutions via REST, WebSocket and a hosted MCP server, plus Hyperliquid perp books. Free tier covers crypto markets.
+- [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202612) - Pinnacle sportsbook odds, prematch and live, as a reference price for sports prediction-market research: no-vig fair price and probability on every outcome over REST and WebSocket, plus a hosted MCP server for AI agents. Free tier is REST with a 30 s delay; WebSocket and closing-line history from $139/mo.
 
 ## Research Tools
 
