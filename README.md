@@ -404,6 +404,7 @@ Do it in real world!
 - [HuobiFeeder](https://github.com/mmmaaaggg/HuobiFeeder) - Connect HUOBIPRO exchange, get market/historical data for ABAT trading platform backtest analysis and live trading.
 - [ctpwrapper](https://github.com/nooperpudd/ctpwrapper) - Shanghai future exchange CTP api.
 - [PENDAX](https://github.com/CompendiumFi/PENDAX-SDK) - Javascript SDK for Trading/Data API and Websockets for cryptocurrency exchanges like FTX, FTXUS, OKX, Bybit, & More
+- [Rizon](https://rizon.markets/docs) - Prediction exchange for horizon contracts (Higher or Lower on Bitcoin, gold and numbers in the news) with a REST and WebSocket API and a remote MCP server, so AI agents can trade. Paper trading with $1,000 and no sign-up.
 
 ### Framework
 
