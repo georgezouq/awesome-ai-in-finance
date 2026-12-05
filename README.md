@@ -124,6 +124,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) - Interactive Brokers TWS/Gateway MCP server for live trading and market access across 150 markets.
 - [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) - **Official** QuantConnect MCP server: write Python trading strategies, run cloud backtests, and deploy live algorithms.
 - [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) - **Official** Korea Investment & Securities Open API with MCP and LLM integration for Korean equity market trading.
+- [muranwirebaugh-cmyk/ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) - **Official** OursMeme MCP server and MIT stdio bridge for BNB Chain perpetual futures on BTC, ETH, BNB, and 24/7 Gold: 48 tools for live Pyth quotes, funding rates, open interest, and unsigned EVM calldata, plus an optional 50-tool Binance Agentic Wallet endpoint.
 
 ### Research & Analysis
 
