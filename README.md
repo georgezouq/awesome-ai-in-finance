@@ -288,6 +288,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [Trading Agent Data](https://www.tradingagentapp.com/developers) - REST API, Python package and hosted MCP server for company financials from official filings and public registers: about 4.27M companies in 13 markets (SEC EDGAR, EDINET, OpenDART, TWSE, the company registers of France, Belgium, Denmark, Sweden, Estonia, Latvia and Slovakia, New Zealand registered charities and Australian Taxation Office tax figures), each figure dated by its filing. Demo key, no signup.
 
 #### Crypto Currencies
 
