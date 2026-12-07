@@ -99,6 +99,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 
 ### Market Data
 
+- [assetfeed/assetfeed-mcp](https://github.com/assetfeed/assetfeed-mcp) - **Official** AssetFeed hosted MCP server: read-only mentions, sentiment and posts about crypto, stocks, ETFs, forex and commodities. Remote server, closed source; sign in with OAuth or use an API key; tool calls use credits.
 - [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server with 39 tools for screeners, multi-timeframe technical analysis, walk-forward backtests, news and sentiment across stocks, crypto, forex, and futures.
 - [dgunning/edgartools](https://github.com/dgunning/edgartools) - 11 MCP tools for SEC EDGAR — every filing type (10-K, 10-Q, 8-K, S-1), no API key required; 1,800+ Smithery installs.
 - [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) - Structured access to income statements, balance sheets, cash flows, stock prices, and market news via the Financial Datasets API.
@@ -325,6 +326,7 @@ Price and Volume process with Technology Analysis Indices
 
 ## Research Tools
 
+- [AssetFeed Classifier API](https://assetfeed.com/models/classifier) - API that labels finance posts and screenshots: content type, promo type, asset classes, event type, direction and entities, plus OCR text of images. Needs an API key; 20 requests per minute.
 - [DDScore](https://www.ddscore.ai/for-investor/) - AI-assisted first-pass due diligence for private-company materials, producing a structured 0–100 score and written report across 12 dimensions while checking relevant claims against current public sources. Supports analyst judgement; not investment advice or a replacement for full due diligence.
 - [Synthical](https://synthical.com) - AI-powered collaborative environment for Research.
 - 🌟🌟 [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Trade efficiently with reinforcement learning.
