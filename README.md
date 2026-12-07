@@ -99,7 +99,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 
 ### Market Data
 
-- [assetfeed/assetfeed-mcp](https://github.com/assetfeed/assetfeed-mcp) - **Official** AssetFeed hosted MCP server: read-only mention counts, recaps and market data for crypto, stocks, ETFs, forex and commodities. Remote server, closed source; sign in with OAuth or use an API key; tool calls use credits.
+- [assetfeed/assetfeed-mcp](https://github.com/assetfeed/assetfeed-mcp) - **Official** AssetFeed hosted MCP server: read-only mentions, sentiment and posts about crypto, stocks, ETFs, forex and commodities. Remote server, closed source; sign in with OAuth or use an API key; tool calls use credits.
 - [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server with 39 tools for screeners, multi-timeframe technical analysis, walk-forward backtests, news and sentiment across stocks, crypto, forex, and futures.
 - [dgunning/edgartools](https://github.com/dgunning/edgartools) - 11 MCP tools for SEC EDGAR — every filing type (10-K, 10-Q, 8-K, S-1), no API key required; 1,800+ Smithery installs.
 - [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) - Structured access to income statements, balance sheets, cash flows, stock prices, and market news via the Financial Datasets API.
