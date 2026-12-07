@@ -288,6 +288,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [S&P 500 Buybacks vs. SBC Open Dataset](https://github.com/weightedshares/sp500-buybacks-sbc-open-dataset) - MIT-licensed SEC EDGAR 10-K open dataset covering 498 S&P 500 USD issuers (2,476 annual filings in CSV and Snappy Parquet, 11 GICS sector medians) comparing cash buybacks, stock-based compensation (SBC), RSU tax withholdings, cover vs. diluted shares, and SBC-adjusted FCF, paired with a keyless read-only Streamable HTTP MCP server (`weightedshares.com/mcp`).
 
 #### Crypto Currencies
 
