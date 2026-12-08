@@ -1,3 +1,4 @@
+- [BankRelay](https://bankrelay.io/?utm_source=awesome_ai_in_finance&utm_medium=github&utm_campaign=first10_v1) ([GitHub](https://github.com/bankrelay/bankrelay-mcp-sandbox)) - Read-only European Open Banking MCP server and local sandbox giving AI assistants structured access to bank balances, transactions, and cash-flow analytics across 2,500+ EU/UK banks.
 # Awesome AI in Finance [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) [![Community](https://img.shields.io/discord/733027681184251937.svg?style=flat&label=Join%20Community&color=7289DA)](https://discord.gg/cqaUf47)
 
 There are millions of trades made in the global financial market every day. Data grows very quickly and people are hard to understand.
