@@ -60,6 +60,7 @@ With the power of the latest artificial intelligence research, people analyze & 
 - [AlphaFinch](https://github.com/shloksobti/alphafinch) - AlphaEvolve-style agent that invents and evolves trading strategies as code, then grades them on sealed holdouts and a pre-registered multi-market exam; no brokerage connection.
 - [multi-agent-investment](https://github.com/lss680455-create/multi-agent-investment) - Multi-agent equity research with three reasoning modes and deterministic signal fusion; decisions are reproducible from a pure-function core, with an offline demo that needs no API keys.
 - [FriesTrader](https://github.com/YizhiSong/FriesTrader) - Claude Code template for automated live orders through Robinhood Agentic Trading MCP, with rule-based position sizing and trade limits. Requires an eligible Robinhood Agentic Trading account.
+- [Trade Copilot](https://tradecopilot.app) - Hosted AI trading assistant for crypto traders. Reads Binance, Bybit, OKX and Coinbase accounts through read-only API keys, or a Hyperliquid address, and works from the trader's live positions, trade history and own rules: market analysis, a pre-trade check of a planned setup, and reviews of closed trades. 7-day free trial.
 
 ## LLMs
 
