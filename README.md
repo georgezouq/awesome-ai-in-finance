@@ -173,6 +173,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [ai-agent-playbook](https://github.com/Electricitysheep/ai-agent-playbook) - Knowledge base and runnable experiments on AI agent engineering, quantitative finance, and LLM-based factor research.
 - [Agents Finance](https://agentsfinance.io/) - Free bilingual (EN/ES) directory of real AI-agent use cases in accounting, FP&A, treasury and ERPs, with sources, evidence level and copyable prompts.
 - [EcoFinLearn](https://ecofinlearning.com) - Free in-browser Python, pandas, scikit-learn and SQL lessons for finance and economics students, including return prediction with scikit-learn; runs on Pyodide and SQLite with no signup.
+- [Huginai](https://huginai.com/) - Public paper-trading record of an AI crypto signal desk, including the three closed cohorts with win rate against breakeven, fee-free replays and an hourly Hyperliquid funding-carry test.
 
 ## Strategies & Research
 
