@@ -408,6 +408,7 @@ Do it in real world!
 ### Framework
 
 - [tf-quant-finance](https://github.com/google/tf-quant-finance) - High-performance TensorFlow library for quantitative finance.
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Machine-paid x402 v2.18 Base USDC API & remote MCP server (`io.github.foredstudio/oleg-x402-tools`) with DeFi TVL/liquidity, EVM/Solana gas oracles, smart-contract security, and Web3 risk audit tools (zero API keys).
 
 ### Visualizing
 
