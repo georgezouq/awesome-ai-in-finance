@@ -122,6 +122,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) - 22-tool MCP server for 60+ EVM-compatible networks: token balances, smart contracts, and DeFi operations.
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - **Official** OKX MCP server: AI agent trading of spot, perpetuals, and futures with full order management.
 - [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) - Interactive Brokers TWS/Gateway MCP server for live trading and market access across 150 markets.
+- [vuto-ai/boxline-ibkr](https://github.com/vuto-ai/boxline-ibkr) - Open-source MIT Interactive Brokers IB Gateway / TWS `ib_async` CLI and 6-tool remote MCP server (`https://boxline-ibkr.vuto-lilt.workers.dev/api/mcp`) for live NY Fed SOFR / ECB ESTR short box spread pricing (Cboe SPX & Eurex ESTX50), IRC Sec 1256 Form 6781 modeling, and read-only `whatIfOrder` margin checks.
 - [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) - **Official** QuantConnect MCP server: write Python trading strategies, run cloud backtests, and deploy live algorithms.
 - [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) - **Official** Korea Investment & Securities Open API with MCP and LLM integration for Korean equity market trading.
 
