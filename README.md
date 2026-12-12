@@ -310,6 +310,7 @@ Price and Volume process with Technology Analysis Indices
 #### News Data
 
 - [WorldMonitor](https://github.com/koala73/worldmonitor) - AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.
+- [AlphAI](https://alphai.io/developers) - Financial news API with per-ticker sentiment labels and explanations. Includes story IDs for grouping reports of the same event.
 
 #### Alternative Data
 
