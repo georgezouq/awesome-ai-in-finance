@@ -60,6 +60,7 @@ With the power of the latest artificial intelligence research, people analyze & 
 - [AlphaFinch](https://github.com/shloksobti/alphafinch) - AlphaEvolve-style agent that invents and evolves trading strategies as code, then grades them on sealed holdouts and a pre-registered multi-market exam; no brokerage connection.
 - [multi-agent-investment](https://github.com/lss680455-create/multi-agent-investment) - Multi-agent equity research with three reasoning modes and deterministic signal fusion; decisions are reproducible from a pure-function core, with an offline demo that needs no API keys.
 - [FriesTrader](https://github.com/YizhiSong/FriesTrader) - Claude Code template for automated live orders through Robinhood Agentic Trading MCP, with rule-based position sizing and trade limits. Requires an eligible Robinhood Agentic Trading account.
+- [Quant Agent Reality Bench](https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench) - Open-source (MIT) empirical benchmark, deterministic multi-agent risk guardrail framework, and offline Monte Carlo simulator evaluating LLM trading and prediction-market agents across S&P 500, Tadawul, DFM, EGX30, and Polymarket, with Arabic/English financial disclosure token-tax analysis; strictly research and simulation only, no live brokerage execution.
 
 ## LLMs
 
