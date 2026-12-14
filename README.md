@@ -113,6 +113,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - Federal Reserve Economic Data (FRED) MCP server: access 800,000+ macroeconomic time series.
 - [livetennisapi/livetennisapi-mcp](https://github.com/livetennisapi/livetennisapi-mcp) - Open-source MCP server for tennis scores, fixtures, rankings, and win probabilities for prediction-market research. API plan limits apply.
 - [itulo/eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - Open-source MCP server for official EU open data: ECB FX rates, policy rates and HICP inflation, EU consolidated sanctions screening, VIES VAT validation, and GLEIF LEI ownership chains. No API key for these tools; same tools also available as pay-per-use Apify actors.
+- [webinstudio-plugins/webin-x402-mcp-gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Open-source Cloudflare Workers Streamable HTTP MCP server and REST gateway (v2.7.0, 19 tools / 39 APIs) covering bilingual (EN/KO) South Korea KRX/KOSPI/KOSDAQ corporate signals (2,700+ listed firms, valuations, 4Y financials & KOSCOM/OpenDART disclosures without brokerage or OpenDART keys), live Polymarket × Kalshi v2 × Manifold prediction-market arbitrage spreads, DefiLlama yields, and DexScreener + GoPlus token risk. Free zero-key `/v1/preview/*` previews; uncapped access via x402 Base USDC ($0.001–$0.04/call), $9/mo MCPize Pro (50 free/mo), or $19/mo API key.
 
 ### Trading Execution
 
