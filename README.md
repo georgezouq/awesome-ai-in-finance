@@ -314,7 +314,8 @@ Price and Volume process with Technology Analysis Indices
 #### Alternative Data
 
 - [Adanos Market Sentiment API](https://api.adanos.org/docs/) - Market sentiment API for AI finance agents covering stocks across Reddit, X/Twitter, news, and Polymarket prediction markets with buzz, sentiment, trending, and comparison signals.
-- [Pizzint](https://www.pizzint.watch/) - Pentagon Pizza Index (PizzINT) is a real-time Pentagon pizza tracker that visualizes unusual activity at Pentagon-area pizzerias. It highlights a signal that has historically aligned with late-night, high-tempo operations and breaking news.
+- [Pizzint]
+- [FranchisorMap US Franchise FDD & SBA Dataset](https://franchisormap.com/studies) - Open CC BY 4.0 alternative dataset indexing 1,989 US franchise systems from 4,280 state FDD filings and 35,217 federal SBA 7(a)/504 loans (charge-offs, state fee-escrow orders, auditor going-concern flags, and 15 PE rollups). Free CSVs, per-brand JSON endpoints, and [GitHub repo](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset).(https://www.pizzint.watch/) - Pentagon Pizza Index (PizzINT) is a real-time Pentagon pizza tracker that visualizes unusual activity at Pentagon-area pizzerias. It highlights a signal that has historically aligned with late-night, high-tempo operations and breaking news.
 
 #### Prediction Markets
 
