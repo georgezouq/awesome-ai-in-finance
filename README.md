@@ -394,6 +394,7 @@ For Back Test & Live trading
 - [finta](https://github.com/peerchemist/finta) - Common financial technical indicators implemented in Python-Pandas (70+ indicators).
 - [tulipnode](https://github.com/TulipCharts/tulipnode) - Official Node.js wrapper for Tulip Indicators. Provides over 100 technical analysis overlay and indicator functions.
 - [techan.js](https://github.com/andredumas/techan.js) - A visual, technical analysis and charting (Candlestick, OHLC, indicators) library built on D3.
+- [QuantWave](https://github.com/lavs9/quantwave) - Polars-native technical analysis and backtesting with a Rust core, for Python and Rust. 242 indicators, plus KAN and TIN models that learn indicator parameters from data. MIT licensed.
 
 ## Exchange API
 
