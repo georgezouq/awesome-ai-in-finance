@@ -322,6 +322,7 @@ Price and Volume process with Technology Analysis Indices
 - [PolyMind](https://polyminds.netlify.app/) - Real-time Polymarket trading alerts with multi-AI analysis (Groq, Claude, Gemini). Track whale bets, volume spikes, coordinated wallets, and 12 signal types. Free tier available.
 - [Live Tennis API](https://docs.livetennisapi.com) - Tennis scores, win probabilities, and historical match results for prediction-market research via REST and WebSocket. History and advanced features require paid plans.
 - [Resolved Markets](https://resolvedmarkets.com) - Historical Polymarket order book snapshots, trades and resolutions via REST, WebSocket and a hosted MCP server, plus Hyperliquid perp books. Free tier covers crypto markets.
+- [PolyOdds AI](https://www.polyoddsai.com) - AI research estimates on Polymarket markets with every call graded publicly (accuracy record and paper-trading log open to all). Free Deep Research daily; Free / Pro $9 / Whale $29.
 
 ## Research Tools
 
