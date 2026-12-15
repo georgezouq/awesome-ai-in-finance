@@ -78,6 +78,7 @@ With the power of the latest artificial intelligence research, people analyze & 
 - [LLMs Meet Finance](https://arxiv.org/abs/2504.13125) - A three-stage fine-tuning pipeline (SFT → DPO → synthetic-data RL) that adapts Qwen2.5 and DeepSeek-R1 to financial tasks on the Open FinLLM Leaderboard, with findings on cross-task transfer and data scaling laws in finance.
 - [MMESGBench](https://github.com/Zhanglei1103/MMESGBench) - First multimodal benchmark for understanding and complex reasoning over real-world ESG reports; 933 expert-validated QA pairs across 45 documents with text/table/chart evidence and single-page, cross-page, and unanswerable questions (ACM MM 2025).
 - [ESGenius](https://github.com/ANGEL-NTU/ESGenius) - The first benchmark for evaluating LLMs on Environmental, Social, and Governance (ESG) and sustainability knowledge; 1,136 expert-validated multiple-choice questions plus a curated source corpus, evaluating 50 LLMs under zero-shot and RAG (EMNLP 2025).
+- [Tradestie Open-Source Finance LLMs & ModernFinBERT](https://github.com/jamreludhi/tradestie-finance-llms) - 11 Apache 2.0 open-weight financial LLMs & encoders ([Model Hub](https://tradestie.com/tools/open-source-finance-llm/), [Hugging Face](https://huggingface.co/abhiphull)), including `Tradestie-ModernFinBERT` (8,192-token drop-in FinBERT upgrade: 90.33% vs 67.00% acc across 300 unseen financial texts) and SEC EDGAR Moat / Reverse DCF models.
 
 ## Skills
 
