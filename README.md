@@ -199,6 +199,7 @@ Price and Volume process with Technology Analysis Indices
 - [patternity](https://github.com/quantium-ai/patternity) - Deterministic algorithm for stock price prediction, focusing on pattern recognition in historical data.
 - [Quantium Research](https://github.com/quantium-ai/research) - Research experiments exploring uncommon quant techniques.
 - [PredixLab Signals](https://github.com/predixlab/predixlab-signals) - Python research pipeline for daily US equity signals (S&P 500 / Nasdaq-100): LightGBM with purged walk-forward validation, next-session backtests with per-side costs, and leakage tests. Daily data only; not live quotes.
+- [market-regimes-hmm](https://github.com/regimeforecast/market-regimes-hmm) - Walk-forward hidden Markov model of volatility regimes in Python, with labels that never use later data and a comparison with the VIX.
 
 ### Portfolio Management
 
