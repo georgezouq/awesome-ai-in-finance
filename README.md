@@ -315,6 +315,7 @@ Price and Volume process with Technology Analysis Indices
 
 - [Adanos Market Sentiment API](https://api.adanos.org/docs/) - Market sentiment API for AI finance agents covering stocks across Reddit, X/Twitter, news, and Polymarket prediction markets with buzz, sentiment, trending, and comparison signals.
 - [Pizzint](https://www.pizzint.watch/) - Pentagon Pizza Index (PizzINT) is a real-time Pentagon pizza tracker that visualizes unusual activity at Pentagon-area pizzerias. It highlights a signal that has historically aligned with late-night, high-tempo operations and breaking news.
+- [SanctionsDB](https://github.com/MikolajGolowski/sanctionsdb-cli) - Normalized 4-jurisdiction financial sanctions watchlist dataset (US OFAC SDN/Consolidated, EU FSF, UK FCDO, UN SC) with a zero-dependency MIT offline screening CLI (fuzzy name matching plus crypto wallet, tax ID, and IMO vessel lookups). Free 500-entity sample and browser lookup at [sanctionsdb.packpasseu.com](https://sanctionsdb.packpasseu.com); full SQLite/JSONL/CSV commercial data packs are one-time paid (operated by techrelis Sp. z o.o.).
 
 #### Prediction Markets
 
