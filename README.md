@@ -288,6 +288,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [Chief Index SEC CEO Benchmarks](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks) - Open CC BY 4.0 SEC EDGAR dataset and [public database](https://chiefindex.com) covering 9,097 public companies, 37,912 historical CEO tenures (2003 to 2026), Form 8-K transitions, Item 402(v) pay, GAAP ROIC, and 760 Say-vs-Do executive filing audits.
 
 #### Crypto Currencies
 
