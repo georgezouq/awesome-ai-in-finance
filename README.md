@@ -404,6 +404,7 @@ Do it in real world!
 - [HuobiFeeder](https://github.com/mmmaaaggg/HuobiFeeder) - Connect HUOBIPRO exchange, get market/historical data for ABAT trading platform backtest analysis and live trading.
 - [ctpwrapper](https://github.com/nooperpudd/ctpwrapper) - Shanghai future exchange CTP api.
 - [PENDAX](https://github.com/CompendiumFi/PENDAX-SDK) - Javascript SDK for Trading/Data API and Websockets for cryptocurrency exchanges like FTX, FTXUS, OKX, Bybit, & More
+- [Bitpont](https://www.bitpont.com/developers/api-reference/) - Request exact-input Solana swap quotes and compare the estimated output, minimum received and fee before signing.
 
 ### Framework
 
