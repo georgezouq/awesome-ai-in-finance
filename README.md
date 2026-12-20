@@ -349,6 +349,8 @@ Price and Volume process with Technology Analysis Indices
 - [FinTwin](https://github.com/SpiliosDimakopoulos/fintwin) - Open source digital twin of 390+ public companies' finances built from SEC XBRL filings, with Monte Carlo stress tests, conformal forecast intervals and an out-of-sample backtest on 5,000+ SEC filers. Live dashboard and paper included.
 - [wallstreetype-research](https://github.com/lss680455-create/wallstreetype-research) - Agent-agnostic equity-research pipeline that turns sell-side report methodology into runnable code: a dual-market data layer (US / A-share), institutional chart families, six layout templates, and Markdown-to-Word/PDF report production.
 
+- [Open Forecast Ledger](https://unclekfckfc.github.io/investors-club/ledger.html) - Public CC BY 4.0 dataset of investment judgments with machine-readable settlement criteria (symbol / operator / threshold / window), auto-settled the day after expiry against public market data and never rewritten; JSON / CSV / JSON Schema / RSS downloads plus a reproducible paper-trading track record. Fictional master-roundtable commentary, not investment advice.
+
 ## Trading System
 
 For Back Test & Live trading
