@@ -367,6 +367,7 @@ For Back Test & Live trading
 - [finclaw](https://github.com/NeuZhou/finclaw) - AI-native quantitative trading engine with 484 alpha factors, genetic algorithm strategy evolution, walk-forward backtesting and paper trading. Supports A-shares, crypto, and MCP server for AI agent integration.
 - [lean](https://github.com/QuantConnect/Lean) - Algorithmic trading engine built for easy strategy research, backtesting and live trading.
 - [lumibot](https://github.com/Lumiwealth/lumibot) - Python framework for backtesting and live trading with the same strategy code, with a built-in AI agent runtime and 12 broker integrations across stocks, options, futures, forex, crypto and prediction markets.
+- [Better Robinhood](https://github.com/donoage/better-robinhood) - Local-first open-source desktop options & equities workstation built on official Robinhood MCP (OAuth 2.1 loopback, OS keychain storage), featuring a 161-rung Active Trader DOM, multi-pod Flexible Grid, SMART midpoint chase, local OCO brackets & trailing stops, and offline simulation mode.
 
 **Combine & Rebuild**
 
