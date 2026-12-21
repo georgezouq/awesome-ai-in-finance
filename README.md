@@ -119,6 +119,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) - **Official** Alpaca MCP server: natural-language trading of US stocks, ETFs, options, and crypto.
 - [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) - **Official** Kraken AI-native CLI with built-in MCP support for spot trading, portfolio management, and market data.
 - [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) - MCP bridge to MetaTrader 5 for natural-language trade execution and live position tracking across forex and futures.
+- [Desmath3/metatrader-mcp](https://github.com/Desmath3/metatrader-mcp) - MIT-licensed MetaTrader 4 and 5 MCP wrapper and hosted API: account data, market data, audit logs, and guarded execution with scoped agent keys, idempotent orders, pre-trade hooks, and a free sandbox.
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) - 22-tool MCP server for 60+ EVM-compatible networks: token balances, smart contracts, and DeFi operations.
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - **Official** OKX MCP server: AI agent trading of spot, perpetuals, and futures with full order management.
 - [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) - Interactive Brokers TWS/Gateway MCP server for live trading and market access across 150 markets.
