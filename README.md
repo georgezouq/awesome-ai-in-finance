@@ -288,6 +288,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [Silicon Floor](https://siliconfloor.com) - Follow the AI stock market for free: 230 AI and chip stocks, their news, the sector's market cap, who owns each company and who bought or sold it each quarter, insider trades, who buys from and lends to whom, financials, guidance and dividends, from SEC filings, with an MCP server so Claude or ChatGPT can answer with sources. No account or API key.
 
 #### Crypto Currencies
 
