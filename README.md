@@ -310,6 +310,7 @@ Price and Volume process with Technology Analysis Indices
 #### News Data
 
 - [WorldMonitor](https://github.com/koala73/worldmonitor) - AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.
+- [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news board that ranks stories from major publishers by AI market-impact score, with search, topics, a daily AI digest, RSS feeds and a free remote MCP server for AI agents.
 
 #### Alternative Data
 
