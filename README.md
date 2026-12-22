@@ -324,6 +324,7 @@ Price and Volume process with Technology Analysis Indices
 - [Resolved Markets](https://resolvedmarkets.com) - Historical Polymarket order book snapshots, trades and resolutions via REST, WebSocket and a hosted MCP server, plus Hyperliquid perp books. Free tier covers crypto markets.
 
 ## Research Tools
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web tool for converting financial statements, invoices, and scanned PDFs into structured, formula-ready Excel (`.xlsx`) and CSV tables.
 
 - [DDScore](https://www.ddscore.ai/for-investor/) - AI-assisted first-pass due diligence for private-company materials, producing a structured 0–100 score and written report across 12 dimensions while checking relevant claims against current public sources. Supports analyst judgement; not investment advice or a replacement for full due diligence.
 - [Synthical](https://synthical.com) - AI-powered collaborative environment for Research.
