@@ -288,6 +288,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [DataCedar](https://datacedar.com) - Historical daily and minute stock bars, dividends and splits for 48 exchanges via REST and a hosted MCP server. Free tier covers 1 year of daily bars and 7 days of minute bars; longer history is paid.
 
 #### Crypto Currencies
 
