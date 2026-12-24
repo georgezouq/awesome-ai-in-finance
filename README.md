@@ -310,6 +310,7 @@ Price and Volume process with Technology Analysis Indices
 #### News Data
 
 - [WorldMonitor](https://github.com/koala73/worldmonitor) - AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.
+- [AI Panics](https://aipanics.com/docs) - AI industry news API: headlines from 146 sources tagged by company, event type, impact and bullish or bearish lean, plus daily AI Panic, Opportunity and Activity indices as a free CSV.
 
 #### Alternative Data
 
