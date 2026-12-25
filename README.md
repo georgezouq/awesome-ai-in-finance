@@ -216,6 +216,7 @@ Price and Volume process with Technology Analysis Indices
 - [High-Frequency-Trading-Model-with-IB](https://github.com/jamesmawm/High-Frequency-Trading-Model-with-IB) - A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion.
 - 🌟 [SGX-Full-OrderBook-Tick-Data-Trading-Strategy](https://github.com/rorysroes/SGX-Full-OrderBook-Tick-Data-Trading-Strategy) - Solutions for high-frequency trading (HFT) strategies using data science approaches (Machine Learning) on Full Orderbook Tick Data.
 - [HFT_Bitcoin](https://github.com/ghgr/HFT_Bitcoin) - Analysis of High Frequency Trading on Bitcoin exchanges.
+- [Stratyx](https://github.com/sigmafieldlabs/stratyx) - Rust, Python, and WebAssembly market-microstructure and algorithmic trading engine with L2/L3 queue-aware limit order book matching, order-flow features (OFI, VPIN, Kyle's lambda, information-driven bars), Avellaneda-Stoikov market making, Almgren-Chriss optimal execution, and ONNX signal inference.
 
 ### Event Drive
 
