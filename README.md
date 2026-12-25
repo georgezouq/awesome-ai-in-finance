@@ -209,6 +209,7 @@ Price and Volume process with Technology Analysis Indices
 - [ml-quant-trading](https://github.com/initial-d/ml-quant-trading) - PyTorch research stack for mask-aware multi-factor modeling, ML baselines, portfolio optimization, and vectorized backtesting.
 - [skfolio](https://github.com/skfolio/skfolio) - Python library for portfolio optimization built on top of scikit-learn.
 - [CAST](https://github.com/FanBroWell/CAST) - Cross-asset Kalman filtering with model predictive control for limiting portfolio drawdown (ICDM 2026).
+- [Finalytics](https://github.com/sigmafieldlabs/finalytics) - Portfolio optimization, risk decomposition, and backtesting engine in Rust with Python and WebAssembly bindings (Mean-Variance, Black-Litterman, Hierarchical Risk Parity, HERC, CVaR, covariance denoising, multi-currency attribution, and Monte Carlo simulation).
 
 
 ### High Frequency Trading
