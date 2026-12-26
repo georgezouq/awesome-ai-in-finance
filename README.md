@@ -113,6 +113,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - Federal Reserve Economic Data (FRED) MCP server: access 800,000+ macroeconomic time series.
 - [livetennisapi/livetennisapi-mcp](https://github.com/livetennisapi/livetennisapi-mcp) - Open-source MCP server for tennis scores, fixtures, rankings, and win probabilities for prediction-market research. API plan limits apply.
 - [itulo/eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - Open-source MCP server for official EU open data: ECB FX rates, policy rates and HICP inflation, EU consolidated sanctions screening, VIES VAT validation, and GLEIF LEI ownership chains. No API key for these tools; same tools also available as pay-per-use Apify actors.
+- [trifectasignals/public-api](https://github.com/trifectasignals/public-api) - **Official** Trifecta Signals MCP server: 11 read-only tools for US market sentiment and breadth (Fear Gauge, Market Oscillator, McClellan Oscillator), CBOE put/call ratios, VIX, credit and consumer health gauges, inflation, Federal Reserve liquidity, and a Sharpe ratio lookup for US stocks and ETFs. Hosted and free, no API key required.
 
 ### Trading Execution
 
@@ -288,6 +289,7 @@ Price and Volume process with Technology Analysis Indices
 - [The Stall](https://github.com/thebrierfox/the-stall) - Pay-per-call API and MCP service aggregating stock, macroeconomic, crypto, and prediction-market data from third-party sources.
 - [autorekt](https://github.com/autorekt/autorekt) - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
 - [US Bank Data](https://github.com/anshuman-pandey/us-bank-data) - Open Python package for selected FDIC institution financial snapshots and multi-bank quarterly panels with explicit units and archived source evidence.
+- [Trifecta Signals](https://trifectasignals.com/api) - Free public JSON feeds for US markets: a daily Fear Gauge sentiment score, a market oscillator reading, 44 US consumer health statistics, inflation categories, a credit health score, and precomputed Sharpe ratios for stocks and ETFs. No account or API key required.
 
 #### Crypto Currencies
 
