@@ -92,6 +92,7 @@ With the power of the latest artificial intelligence research, people analyze & 
 - [financeskills](https://github.com/GAJETOso/financeskills) - Agent skills for financial reporting, audit, reconciliation, journal entries, and accounting workflows referencing IFRS and GAAP.
 - [Krexa](https://github.com/Krexa-xyz/skills) - Agent skill and remote MCP server for turning a trading idea, post or video into fixed rules, backtesting and paper-trading them free, and requesting a user-approved live trading agent on Binance, Coinbase, Kraken, OKX, Bybit, MEXC, Hyperliquid, Polymarket and Solana DEXs.
 - [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - Read-only trading journal and review harness for agents: freezes point-in-time evidence packs, replays them deterministically, and grades rule candidates on a frozen 240-case finance benchmark. MIT.
+- [clawock](https://github.com/KCNyu/clawock) - Harness-agnostic HK and US stock analysis and portfolio risk skills for Claude Code, Codex, OpenClaw, and dsh: certified evidence packs, mandatory opposing bull/bear cases, deterministic Python FX/book reconciliation, and a public code-graded scorecard (no automated order execution). MIT.
 
 ## MCP Servers
 
