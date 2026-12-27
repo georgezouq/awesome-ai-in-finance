@@ -315,6 +315,7 @@ Price and Volume process with Technology Analysis Indices
 
 - [Adanos Market Sentiment API](https://api.adanos.org/docs/) - Market sentiment API for AI finance agents covering stocks across Reddit, X/Twitter, news, and Polymarket prediction markets with buzz, sentiment, trending, and comparison signals.
 - [Pizzint](https://www.pizzint.watch/) - Pentagon Pizza Index (PizzINT) is a real-time Pentagon pizza tracker that visualizes unusual activity at Pentagon-area pizzerias. It highlights a signal that has historically aligned with late-night, high-tempo operations and breaking news.
+- [FilingPulse](https://filingpulse.neuramance.com) - Read-only US public-domain catalyst feed combining SEC EDGAR 8-K filings, FINRA Reg SHO short volume, FRED macro stress, and forward Brier calibration scores via keyless REST JSON (`/v1/signals/intel`, `/v1/signals/brier`) and Streamable HTTP MCP (`/mcp`).
 
 #### Prediction Markets
 
@@ -322,6 +323,7 @@ Price and Volume process with Technology Analysis Indices
 - [PolyMind](https://polyminds.netlify.app/) - Real-time Polymarket trading alerts with multi-AI analysis (Groq, Claude, Gemini). Track whale bets, volume spikes, coordinated wallets, and 12 signal types. Free tier available.
 - [Live Tennis API](https://docs.livetennisapi.com) - Tennis scores, win probabilities, and historical match results for prediction-market research via REST and WebSocket. History and advanced features require paid plans.
 - [Resolved Markets](https://resolvedmarkets.com) - Historical Polymarket order book snapshots, trades and resolutions via REST, WebSocket and a hosted MCP server, plus Hyperliquid perp books. Free tier covers crypto markets.
+- [EdgeTape](https://edgetape.neuramance.com) - Read-only live dashboard and JSON feed (`/api/feed`) tracking Kalshi active Liquidity Incentive Pools, Kalshi non-MVE movers, and Polymarket 24h volume and CLOB orderbook imbalance alongside SEC/FINRA catalysts. Free no-key preview returns the top 5 rows per feed; paid plans unlock all 40 rows.
 
 ## Research Tools
 
