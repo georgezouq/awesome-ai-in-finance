@@ -113,6 +113,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - Federal Reserve Economic Data (FRED) MCP server: access 800,000+ macroeconomic time series.
 - [livetennisapi/livetennisapi-mcp](https://github.com/livetennisapi/livetennisapi-mcp) - Open-source MCP server for tennis scores, fixtures, rankings, and win probabilities for prediction-market research. API plan limits apply.
 - [itulo/eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - Open-source MCP server for official EU open data: ECB FX rates, policy rates and HICP inflation, EU consolidated sanctions screening, VIES VAT validation, and GLEIF LEI ownership chains. No API key for these tools; same tools also available as pay-per-use Apify actors.
+- [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) - Open-source MCP server with a hosted endpoint for Korean stocks on KOSPI, KOSDAQ and KONEX (ETFs excluded): prior-trading-day settled closes, DART filings with receipt times, earnings from periodic filings, and median market-adjusted returns by filing type. No account and no API key. Non-commercial use with attribution; commercial redistribution is not permitted.
 
 ### Trading Execution
 
