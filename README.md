@@ -252,6 +252,7 @@ Price and Volume process with Technology Analysis Indices
 * [MarginSafe.ai](https://marginsafe.ai) - AI stock analysis platform specialized in intrinsic value and Wyckoff timing.
 - [Wickra](https://github.com/wickra-lib/wickra) - Native library computing 500+ technical-analysis indicators over OHLC data, streaming-first; Rust core with Python, Node.js, WASM and a C ABI (C/C++/C#/Go/Java/R) bindings.
 - [PineTS](https://github.com/LuxAlgo/PineTS) - Open-source Pine Script transpiler and runtime for indicators and strategies in Node.js and browsers, using live or custom market data.
+- [technical-analysis-vs-coin-flip](https://github.com/FibAlgo/technical-analysis-vs-coin-flip) - Python counts of how often RSI, MACD, candlestick patterns and a small KNN model got the direction of exchange rates right since 1974, next to coin-flip markets.
 
 ### Lottery & Gamble
 
