@@ -325,7 +325,8 @@ Price and Volume process with Technology Analysis Indices
 
 ## Research Tools
 
-- [DDScore](https://www.ddscore.ai/for-investor/) - AI-assisted first-pass due diligence for private-company materials, producing a structured 0–100 score and written report across 12 dimensions while checking relevant claims against current public sources. Supports analyst judgement; not investment advice or a replacement for full due diligence.
+- [Sentinel Quant & Hedge Fund Compliance OS (Hadj Studio)](https://whop.com/hadj-studio/products/sentinel-quant-hedge-fund-compliance-os-sec-17a-4-mifid-ii-dora/) - Self-hosted, zero-data-retention compliance and trade-surveillance OS for quantitative desks and hedge funds (SEC 17a-4, MiFID II RTS 6, EU DORA) featuring PostgreSQL 16 WORM hash-chained audit logs, FORCE RLS ethical walls, and FastAPI wash-trade verification (Commercial). Docs & `llms.txt`: https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/
+- - [DDScore](https://www.ddscore.ai/for-investor/) - AI-assisted first-pass due diligence for private-company materials, producing a structured 0–100 score and written report across 12 dimensions while checking relevant claims against current public sources. Supports analyst judgement; not investment advice or a replacement for full due diligence.
 - [Synthical](https://synthical.com) - AI-powered collaborative environment for Research.
 - 🌟🌟 [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Trade efficiently with reinforcement learning.
 - [ML-Quant](https://www.ml-quant.com/) - Quant resources from ArXiv (sanity), SSRN, RePec, Journals, Podcasts, Videos, and Blogs.
