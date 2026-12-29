@@ -450,3 +450,4 @@ Do it in real world!
 - [Explore Finance Service Libraries & Projects](https://kandi.openweaver.com/explore/financial-services#Top-Authors) - Explore a curated list of Fintech popular & new libraries, top authors, trending project kits, discussions, tutorials & learning resources on kandi.
 - [AgentMarket](https://agentmarket.cloud) - B2A marketplace for AI agents. 189 listings, 28M+ real energy data records, LangChain/MCP integration.
 - [MeterCall](https://metercall.ai/?v=f&src=github) — One metered API gateway. 21M+ endpoints (payments, SMS, AI, CRMs, gov data). Free tier; pay per call.
+- [contract-state-machine](https://github.com/AlphaMao1/AlphaMao_Skills/blob/main/skills/contract-state-machine/README.en.md) - Zero-dependency agent skill that turns complex M&A contracts into an executable Python state machine to catch hidden lock-in traps and verify redline fixes.
