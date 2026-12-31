@@ -322,6 +322,7 @@ Price and Volume process with Technology Analysis Indices
 - [PolyMind](https://polyminds.netlify.app/) - Real-time Polymarket trading alerts with multi-AI analysis (Groq, Claude, Gemini). Track whale bets, volume spikes, coordinated wallets, and 12 signal types. Free tier available.
 - [Live Tennis API](https://docs.livetennisapi.com) - Tennis scores, win probabilities, and historical match results for prediction-market research via REST and WebSocket. History and advanced features require paid plans.
 - [Resolved Markets](https://resolvedmarkets.com) - Historical Polymarket order book snapshots, trades and resolutions via REST, WebSocket and a hosted MCP server, plus Hyperliquid perp books. Free tier covers crypto markets.
+- [Sardaukar Data](https://sardaukar.ai) - Historical L2 order book snapshots, tick deltas, trades, and cross-venue event mappings in Zstd Parquet across Polymarket (Global and US), Kalshi, Hyperliquid (HIP-4, HIP-3, perps, spot), and PopDEX, with an open-source MIT Python replayer ([preddata-sdk](https://github.com/sardaukardsb/preddata-sdk)). Keyless 1st-of-month samples; full archive requires a paid plan.
 
 ## Research Tools
 
