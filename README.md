@@ -137,6 +137,7 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 - [Beltran12138/evidence-deflator](https://github.com/Beltran12138/evidence-deflator) - Open-source MCP server and Python library that checks how much of an LLM trading backtest falls before the model's training cutoff and how many clean months a claimed Sharpe needs after selection; publishes an evidence-adjusted leaderboard of public AI trading competitions.
 - [financial-reports/financial-reports-mcp-server](https://github.com/financial-reports/financial-reports-mcp-server) - **Official** FinancialFilings MCP server: annual and interim reports, ad-hoc disclosures and ESEF/XBRL filings from securities regulators in about 60 markets, with XBRL financials and company identifiers. Free with a registered account (OAuth).
 - [kburrus64-max/prop-firm-rules](https://github.com/kburrus64-max/prop-firm-rules) - Prop-firm risk rules MCP server (FTMO, Topstep, Apex and more): sourced daily-loss and max-drawdown limits plus a drawdown-room check for trading agents. Stdio or free hosted endpoint, no API key.
+- [ryanduguid/australian-accounting](https://github.com/ryanduguid/australian-accounting) - Native Rust stdio MCP server (AGPL-3.0) and calculation engines for Australian tax, BAS, Division 7A and Payday Super with 181 worksheets and 83 reviewed rate records. Synthetic data only; NOTICE adds section 7(b) attribution terms.
 
 ## Papers
 
