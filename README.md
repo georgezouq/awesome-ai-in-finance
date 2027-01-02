@@ -310,6 +310,7 @@ Price and Volume process with Technology Analysis Indices
 #### News Data
 
 - [WorldMonitor](https://github.com/koala73/worldmonitor) - AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.
+- [AI Power Atlas](https://github.com/amir-h-rassafi/ai-power-atlas) - Open-data world atlas tracking AI capex, hyperscale data-center power, semiconductor/HBM/EUV supply choke points, electricity grids, enterprise spend, and global AI adoption from primary public sources; publishes daily point-in-time snapshots, downloadable CSVs, GeoJSON/JSON, and RSS 2.0 ([Live Atlas](https://amir-h-rassafi.github.io/ai-power-atlas/)).
 
 #### Alternative Data
 
